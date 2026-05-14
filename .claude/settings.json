@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create *)",
+      "Read(//c/Users/lalli/Flutter/**)",
+      "Bash(flutter pub *)",
+      "Bash(flutter build *)",
+      "Bash(flutter gen-l10n *)",
+      "Read(//c/Users/lalli/**)"
+    ]
+  }
+}
